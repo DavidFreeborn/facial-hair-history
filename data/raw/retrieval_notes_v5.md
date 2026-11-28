@@ -1,0 +1,3 @@
+# Retrieval notes, 2026-11-28
+
+Effigies & Brasses metadata was retrieved from `https://effigiesandbrasses.com/search?year_start=1000&year_end=1099&gender=1` and analogous 1100–1199, 1200–1249, 1250–1299, 1300–1349, 1350–1399 and 1400–1449 searches. The pages reported 4, 28, 103, 371, 734, 678 and 650 male monuments, respectively. These are catalogue search counts, not classified subjects. Direct monument thumbnail requests returned access errors; no face annotations were produced from these search results. The metadata counts do not imply deduplication, adult eligibility, Western provenance or contemporary likeness. Earlier Artstor and other access limitations are recorded in the archived methodology. No metadata-only inference of facial-hair absence is included.

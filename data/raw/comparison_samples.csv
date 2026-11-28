@@ -1,0 +1,5 @@
+source,start,end,n,clean_or_no_visible_facial_hair,facial_hair_unspecified,beard_reported,not_reported_bearded,clean,beard,whiskers,moustache,other,combination
+"Fisher (2001), Tate exhibition, count reported by Liu (2024)",1530.0,1630.0,60,5.0,55.0,,,,,,,,
+"Strong catalogue, reported by Fisher (2006), cited by Lawrence (2013)",,,350,,,320.0,30.0,,,,,,
+"Withey (2021), prisoner photos",1856.0,1876.0,635,,,,,265.0,264.0,85.0,16.0,5.0,
+"Robinson (1976), retained ILN images",1856.0,1876.0,1654,,,,,265.0,589.0,522.0,135.0,,143.0

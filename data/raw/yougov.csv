@@ -1,0 +1,4 @@
+year,any_facial_hair_pct,no_facial_hair_pct,beard_and_moustache_cond_pct,beard_only_cond_pct,moustache_only_cond_pct,stubble_cond_pct,other_cond_pct,dont_know_cond_pct,male_n_unweighted,clean,beard,moustache,stubble,other
+2011,37,63,29,3,11,52,4,0,,63,11.840000,4.070000,19.240000,1.850000
+2016,42,58,44,5,8,40,3,0,746.000000,58,20.580000,3.360000,16.800000,1.260000
+2023,54,46,62,7,4,24,2,1,984.000000,46,37.260000,2.160000,12.960000,1.620000
